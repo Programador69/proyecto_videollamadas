@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="index.css"> Entorno de pruebas -->
+    <title>Videollamadas Privadas</title>
+</head>
+
+<style>
+    body {
+    background: rgb(84, 182, 212);
+}
+
+header {
+    background-color: #74c5f5;
+    color: rgb(16, 107, 125);
+    padding: 10px;
+    text-align: center;
+}
+
+.instrucciones {
+    font-size: 18px;
+    margin: 20px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.instrucciones button {
+    background-color: #74c5f5;
+    border: 3px dashed rgb(16, 107, 125);
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.instrucciones button:hover {
+    background-color: #5aaedc;
+    transform: scale(1.1);
+}
+
+.controles {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px;
+}
+
+.controles button {
+    background-color: #74c5f5;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    border-bottom: 2px solid rgb(16, 107, 125);
+    box-shadow: 2px 4px #999;
+}
+
+.controles button:hover {
+    background-color: #5aaedc;
+    box-shadow: none;
+}
+
+video {
+    width: 300px;
+    height: 200px;
+    background: black;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+#contenedorCamaras {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+</style>
+
+<body>
+
+    <header>
+        <h1>Bienvenido a Videollamadas HUX</h1>
+    </header>
+
+    <main>
+        <section class="instrucciones">
+            <p>Para iniciar una videollamada privada, haga clic en el siguiente enlace:</p>
+            <button id="btnIniciarLlamada" >Iniciar Videollamada</button>
+        </section>
+
+        <section class="controles">
+            <button id="btnMicro" >Apagar Microfono</button>
+            <button id="btnCamara" >Apagar Camara</button>
+            <button id="btnFinalizar" >Finalizar Llamada</button>
+        </section>
+
+        <section id="contenedorCamaras">
+        </section>
+    </main>
+
+    <script defer src="/static/index.js" ></script>
+</body>
+</html>

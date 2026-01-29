@@ -1,0 +1,67 @@
+body {
+    background: rgb(84, 182, 212);
+}
+
+header {
+    background-color: #74c5f5;
+    color: rgb(16, 107, 125);
+    padding: 10px;
+    text-align: center;
+}
+
+.instrucciones {
+    font-size: 18px;
+    margin: 20px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.instrucciones button {
+    background-color: #74c5f5;
+    border: 3px dashed rgb(16, 107, 125);
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.instrucciones button:hover {
+    background-color: #5aaedc;
+    transform: scale(1.1);
+}
+
+.controles {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px;
+}
+
+.controles button {
+    background-color: #74c5f5;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    border-bottom: 2px solid rgb(16, 107, 125);
+    box-shadow: 2px 4px #999;
+}
+
+.controles button:hover {
+    background-color: #5aaedc;
+    box-shadow: none;
+}
+
+video {
+    width: 300px;
+    height: 200px;
+    background: black;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+#contenedorCamaras {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
