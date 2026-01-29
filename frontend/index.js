@@ -60,7 +60,8 @@ const crearNuevaConexion = (peer_id, crearOferta) => {
 }
 
 const conectarAlSignaling = () => {
-    socket = new WebSocket(`ws://${window.location.host}/ws/${room_id}`);
+    const protocolo = window.location.protocol === 'https:' ? 'wss' : 'ws';
+    socket = new WebSocket(`${protocolo}://${window.location.host}/ws/${room_id}`);
     
     socket.onmessage = async (message) => {
         const data = JSON.parse(message.data);
